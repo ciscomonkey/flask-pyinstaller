@@ -1,3 +1,5 @@
+
+
 # flask-pyinstaller
 
 Just my notes on creating standalone flask app using pyinstaller for some projects I am working on.
@@ -52,7 +54,7 @@ Don't run it as ```./build/normal_flaskapp``` as this puts the templates folder 
 The problem is that when the site is running in packaged form, the templates are inside
 a directory called _MEIxxxxxx under the temp directory (see https://pyinstaller.readthedocs.io/en/stable/runtime-information.html#using-file) and you have to tell Flask about this.
 
-To do this use the template_folder argument (see http://flask.pocoo.org/docs/1.0/api/#application-object).
+To do this use the template_folder and static_folder arguments (see http://flask.pocoo.org/docs/1.0/api/#application-object).
 
 Finally, the if clause is there to ensure that we can still use it unpackaged during development.
 
